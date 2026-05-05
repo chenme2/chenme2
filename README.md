@@ -1,6 +1,6 @@
 # Hey, I'm Mengyang
 
-Senior Data/AI Engineer based in Helsinki. Currently building [Elva](https://withelva.com) — a B2B mobility platform.
+Senior Data/AI Engineer based in Helsinki. Currently building [Elva](https://withelva.com) — an AI native B2B global mobility platform.
 
 Previously led data platform engineering at Unity (petabyte-scale ads analytics) and built data lakehouses at Hiab and Finnair.
 
